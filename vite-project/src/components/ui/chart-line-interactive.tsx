@@ -62,8 +62,7 @@ const chartConfig = {
 } satisfies ChartConfig
 
 export function ChartLineInteractive() {
-  const [activeChart, setActiveChart] =
-    React.useState<keyof typeof chartConfig>("desktop")
+  const [activeChart, _] =React.useState<keyof typeof chartConfig>("desktop")
 
 
   return (
