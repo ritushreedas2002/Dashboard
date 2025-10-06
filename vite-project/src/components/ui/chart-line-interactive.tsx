@@ -69,7 +69,8 @@ export function ChartLineInteractive() {
     <ResponsiveContainer width="100%" height="100%">
         <ChartContainer
           config={chartConfig}
-          className="w-full h-[100%]"
+          className="w-full h-full 
+             [mask-image:linear-gradient(to_right,transparent_2%,black_29%,black_85%,transparent_98%)]"
         >
           <LineChart
             accessibilityLayer
@@ -78,6 +79,7 @@ export function ChartLineInteractive() {
               left: 12,
               right: 12,
             }}
+            className=""
           >
             <ChartTooltip
               content={

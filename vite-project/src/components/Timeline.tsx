@@ -2,13 +2,13 @@ import { BarChart3 } from "lucide-react"
 
 const Timeline = () => {
   return (
-    <div className="bg-gray-100 rounded-3xl p-4 relative w-1/2 h-full">
+    <div className="bg-gray-100 rounded-3xl p-4 relative w-1/2 h-full ">
       <div className="absolute top-4 left-4 w-10 h-10 rounded-full bg-white flex items-center justify-center shadow">
         <BarChart3 className="text-black w-5 h-5" />
       </div>
 
       {/* Grid background */}
-      <div className="grid grid-rows-6 grid-cols-6 w-full h-full">
+      <div className="grid grid-rows-6 grid-cols-6 w-full h-full [mask-image:linear-gradient(to_right,transparent_2%,black_29%,black_85%,transparent_98%)]">
         {Array.from({ length: 36 }).map((_, i) => (
           <div
             key={i}

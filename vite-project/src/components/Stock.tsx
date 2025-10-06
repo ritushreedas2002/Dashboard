@@ -9,7 +9,7 @@ const Stock=()=>{
             </div>
             <p className="text-xl font-bold"><span className="text-orange-400">$</span>16,073.95</p>
         </div>
-        <div className="h-[40%]">
+        <div className="h-[40%] ">
             <ChartLineInteractive/>
         </div>
         <div>
